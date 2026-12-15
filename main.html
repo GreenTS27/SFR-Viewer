@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Continuum Spectrum — SFR Comparison</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h1>SFR Functions</h1>
+    <p>Select which SFR histories to compare.</p>
+    <div id="options"></div>
+
+    <div class="time-control">
+      <h2>Time</h2>
+      <p id="time-label">t = — Myr</p>
+      <input type="range" id="time-slider" min="0" max="0" value="0" step="1" disabled>
+    </div>
+  </div>
+  <div class="content">
+    <div id="chart"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="cerebro.js"></script>
+</body>
+</html>
